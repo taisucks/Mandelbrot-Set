@@ -15,9 +15,7 @@ In the program, the Mandelbrot algorithm repeats a number of times until the num
 
 Complex numbers are separated into their real and imaginary parts. We can do this by factoring (Zn)^2 which is equal to (a+bi)^2.
 
-$$
-(a + bi)^2 = a^2 + 2abi - b^2
-$$
+$(a + bi)^2 = a^2 + 2abi - b^2$
 
 Real: $a^2 - b^2 + c$
 
