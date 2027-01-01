@@ -14,11 +14,13 @@ This recursive formula decides if each complex number on the complex plane (real
 In the program, the Mandelbrot algorithm repeats a number of times until the number has passed a threshold. The user can set the depth, or how many recursions. (more recursions = more depth)
 
 Complex numbers are separated into their real and imaginary parts. We can do this by factoring (Zn)^2 which is equal to (a+bi)^2.
+
 $$
 (a + bi)^2 = a^2 + 2abi - b^2
 $$
 
 Real: $a^2 - b^2 + c$
+
 Imaginary: $2abi + c_i$
 
 Now we can check if the real or imaginary part of z is in bounds and repeat 
